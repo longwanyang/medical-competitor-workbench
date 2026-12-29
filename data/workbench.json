@@ -1,0 +1,586 @@
+{
+ "updated_at": "2026-12-29T04:17:55.693904+00:00",
+ "tables": {
+  "products": [
+   {
+    "ASIN": "B0HHRL2G47",
+    "上架日期": "2026-10-10T00:00:00Z",
+    "产品中文名": "奶杏色上翻马桶扶手",
+    "产品图片": [
+     {
+      "id": "c2OKAj5zYqU4",
+      "imageUrl": "https://raw.githubusercontent.com/longwanyang/medical-competitor-workbench/main/images/img_01_gWEaOVVW3f86VBS6wUohPn.jpg",
+      "title": "企业微信截图_20261225153720.jpg"
+     }
+    ],
+    "产品线": "马桶扶手",
+    "价格": 109.99,
+    "侵权判定": "有侵权风险",
+    "入选原因": "配色",
+    "包装尺寸": "66.04 x 43.18 x 10.16 cm",
+    "品牌": "Golvorix",
+    "国家": "美国",
+    "平台": "亚马逊",
+    "数据来源": "手动录入",
+    "站点代码": "US",
+    "类目名称": "Toilet Safety Frames & Rails",
+    "结构评估": "上翻结构方便使用",
+    "近一个月销量": 100,
+    "配色分析": "奶杏色家居配色",
+    "重点结构尺寸": "无",
+    "销量统计时间": "2026-12-25T00:00:00Z",
+    "record_id": "IrZFnRpk1MOzqLVezy1qnH"
+   },
+   {
+    "ASIN": "B0H3THSF9C",
+    "上架日期": "2026-09-17T00:00:00Z",
+    "产品中文名": "轮椅马桶椅",
+    "产品图片": [
+     {
+      "id": "BW9FfGnjcD15",
+      "imageUrl": "https://raw.githubusercontent.com/longwanyang/medical-competitor-workbench/main/images/img_02_9YmjyORC7mNYu9uLK5Cgy7.png",
+      "title": "image.png"
+     }
+    ],
+    "产品线": "马桶椅 / 增高椅",
+    "产品重量": "10.96 kg",
+    "价格": 199.99,
+    "入选原因": "结构",
+    "包装尺寸": "64.01 x 45.21 x 24.64 cm",
+    "品牌": "See more HOLYHEAL products",
+    "国家": "美国",
+    "平台": "亚马逊",
+    "数据来源": "手动录入",
+    "站点代码": "US",
+    "类目名称": "Bedside Commodes",
+    "结构评估": "结构简单",
+    "近一个月销量": 100,
+    "配色分析": "基础藏蓝配色",
+    "销量统计时间": "2026-12-25T00:00:00Z",
+    "record_id": "M9QZiPeARNmtSTKztIauKh"
+   },
+   {
+    "ASIN": "B0GG15ZH57",
+    "上架日期": "2026-07-07T00:00:00Z",
+    "产品中文名": "扶手加高协步椅",
+    "产品名称": "咖色扶手加高协步椅",
+    "产品图片": [
+     {
+      "id": "VAOSukLaHLi7",
+      "imageUrl": "https://raw.githubusercontent.com/longwanyang/medical-competitor-workbench/main/images/img_03_k6TgUqgZnjFr7Uvbq5DFeG.png",
+      "title": "image.png"
+     }
+    ],
+    "产品线": "协步椅",
+    "入选原因": "配色",
+    "品牌": "VOTOHRT",
+    "国家": "美国",
+    "平台": "亚马逊",
+    "数据来源": "手动录入",
+    "站点代码": "US",
+    "类目名称": "Standard Walkers",
+    "配色分析": "咖黑配色",
+    "record_id": "aFl8C7nzgQKPMriDpoasG4"
+   },
+   {
+    "ASIN": "B0H2LYPNBC",
+    "上架日期": "2026-08-24T00:00:00Z",
+    "产品中文名": "棕绿协步椅",
+    "产品名称": "绿棕协步椅",
+    "产品图片": [
+     {
+      "id": "cSlbe3rok9AJ",
+      "imageUrl": "https://raw.githubusercontent.com/longwanyang/medical-competitor-workbench/main/images/img_04_mq74Mxtvo17Spu6fKOCk7h.png",
+      "title": "image.png"
+     }
+    ],
+    "产品线": "协步椅",
+    "入选原因": "配色",
+    "品牌": "HOMENURSE",
+    "国家": "美国",
+    "平台": "亚马逊",
+    "数据来源": "手动录入",
+    "站点代码": "US",
+    "类目名称": "Standard Walkers",
+    "近一个月销量": 100,
+    "销量统计时间": "2026-12-25T00:00:00Z",
+    "record_id": "nIweBI6vvoCwWm4X7mlRZU"
+   },
+   {
+    "上架日期": "2026-08-24T00:00:00Z",
+    "产品中文名": "绿棕协步椅+棕色袋子",
+    "产品名称": "绿棕协步椅+棕色袋子",
+    "产品图片": [
+     {
+      "id": "A1Sk1Tl7ePKG",
+      "imageUrl": "https://raw.githubusercontent.com/longwanyang/medical-competitor-workbench/main/images/img_05_VNr3K7aJ5IlZ3juTIMnQO5.png",
+      "title": "image.png"
+     }
+    ],
+    "产品线": "协步椅",
+    "入选原因": "配色",
+    "品牌": "HOMENURSE",
+    "国家": "美国",
+    "平台": "亚马逊",
+    "数据来源": "手动录入",
+    "站点代码": "US",
+    "类目名称": "Standard Walkers",
+    "近一个月销量": 100,
+    "销量统计时间": "2026-12-25T00:00:00Z",
+    "record_id": "eUECBcxTg1q7Nbzx7xXv0W"
+   },
+   {
+    "ASIN": "B0HGQ78H7T",
+    "上架日期": "2026-09-19T00:00:00Z",
+    "产品中文名": "雾霾蓝洗澡椅",
+    "产品名称": "雾霾蓝洗澡椅",
+    "产品图片": [
+     {
+      "id": "5LxyO3KRqO24",
+      "imageUrl": "https://raw.githubusercontent.com/longwanyang/medical-competitor-workbench/main/images/img_06_jbvPvorbch7GngfR6yULJB.png",
+      "title": "image.png"
+     }
+    ],
+    "产品线": "洗澡椅",
+    "入选原因": "配色",
+    "品牌": "KingPavonini",
+    "国家": "美国",
+    "平台": "亚马逊",
+    "数据来源": "手动录入",
+    "站点代码": "US",
+    "类目名称": "Bath & Shower Safety Seating & Transfer Benches",
+    "近一个月销量": 200,
+    "销量统计时间": "2026-12-25T00:00:00Z",
+    "record_id": "9soycrhFGGiBvyQymL2y0S"
+   },
+   {
+    "ASIN": "B0HGQ8GTNC",
+    "上架日期": "2026-09-19T00:00:00Z",
+    "产品中文名": "天青色·洗澡椅",
+    "产品名称": "天青色洗澡椅",
+    "产品图片": [
+     {
+      "id": "4xTzBQh40qNU",
+      "imageUrl": "https://raw.githubusercontent.com/longwanyang/medical-competitor-workbench/main/images/img_07_ilzNSNV2IHi2MqtmQju1lH.png",
+      "title": "image.png"
+     }
+    ],
+    "产品线": "洗澡椅",
+    "入选原因": "配色",
+    "品牌": "KingPavonini",
+    "国家": "美国",
+    "平台": "亚马逊",
+    "数据来源": "手动录入",
+    "站点代码": "US",
+    "类目名称": "Bath & Shower Safety Seating & Transfer Benches",
+    "近一个月销量": 100,
+    "销量统计时间": "2026-12-25T00:00:00Z",
+    "record_id": "EmTamUHGqUhT6Z0GEMfKQv"
+   },
+   {
+    "ASIN": "B0H3VBVCXN",
+    "上架日期": "2026-08-01T00:00:00Z",
+    "产品中文名": "绿黑前臂拐",
+    "产品名称": "绿黑前臂拐",
+    "产品图片": [
+     {
+      "id": "jabEfrF6jXhK",
+      "imageUrl": "https://raw.githubusercontent.com/longwanyang/medical-competitor-workbench/main/images/img_08_34ujxu1aI1jhbcCS93IAgk.png",
+      "title": "image.png"
+     }
+    ],
+    "产品线": "拐杖",
+    "入选原因": "配色",
+    "品牌": "unioncare",
+    "国家": "美国",
+    "平台": "亚马逊",
+    "数据来源": "手动录入",
+    "站点代码": "US",
+    "类目名称": "Crutches",
+    "近一个月销量": 800,
+    "销量统计时间": "2026-12-25T00:00:00Z",
+    "record_id": "Sm6xf9EccgrQhgLYbYC5GF"
+   },
+   {
+    "ASIN": "B0GRV1MLTN",
+    "上架日期": "2026-06-09T00:00:00Z",
+    "产品中文名": "扶手下翻防撞条人体工程学床边扶手",
+    "产品图片": [
+     {
+      "id": "NneITZ2Fzvb1",
+      "imageUrl": "https://raw.githubusercontent.com/longwanyang/medical-competitor-workbench/main/images/img_09_Uwgj4ApT3NPU7GHlYcLiwQ.png",
+      "title": "image.png"
+     },
+     {
+      "id": "W2PPg5rqhr3e",
+      "imageUrl": "https://raw.githubusercontent.com/longwanyang/medical-competitor-workbench/main/images/img_10_v8ztEYUj8kQMIq9XH91lWJ.png",
+      "title": "image.png"
+     }
+    ],
+    "产品线": "床边扶手",
+    "入选原因": "结构",
+    "品牌": "NIMOOD",
+    "国家": "美国",
+    "平台": "亚马逊",
+    "数据来源": "手动录入",
+    "站点代码": "US",
+    "类目名称": "Assisting Rails",
+    "近一个月销量": 700,
+    "销量统计时间": "2026-12-25T00:00:00Z",
+    "record_id": "pCbGkmkMpRDB5UovXnKzdi"
+   },
+   {
+    "ASIN": "B0HJ2LYGPN",
+    "上架日期": "2026-10-26T00:00:00Z",
+    "产品中文名": "扶手侧翻床边扶手",
+    "产品图片": [
+     {
+      "id": "QyyWT2IAAUKS",
+      "imageUrl": "https://raw.githubusercontent.com/longwanyang/medical-competitor-workbench/main/images/img_11_rq8ctSZHkKtX4ZNzotNSSj.png",
+      "title": "image.png"
+     }
+    ],
+    "产品线": "床边扶手",
+    "入选原因": "结构",
+    "品牌": "FITGOT",
+    "国家": "美国",
+    "平台": "亚马逊",
+    "数据来源": "手动录入",
+    "站点代码": "US",
+    "近一个月销量": 400,
+    "销量统计时间": "2026-12-25T00:00:00Z",
+    "record_id": "VmMjoYzQC3kTyJa4EF8YP3"
+   },
+   {
+    "ASIN": "B0FNW81SSX",
+    "上架日期": "2025-09-02T00:00:00Z",
+    "产品中文名": "插销固定 加高步凳",
+    "产品图片": [
+     {
+      "id": "32ZYL12qxYHz",
+      "imageUrl": "https://raw.githubusercontent.com/longwanyang/medical-competitor-workbench/main/images/img_12_HND7mstBLJOYleuilG8O9y.png",
+      "title": "image.png"
+     }
+    ],
+    "产品线": "工具凳 / 步凳",
+    "入选原因": "结构",
+    "品牌": "GMGSPT",
+    "国家": "美国",
+    "平台": "亚马逊",
+    "数据来源": "手动录入",
+    "站点代码": "US",
+    "类目名称": "Step Ladders",
+    "近一个月销量": 300,
+    "销量统计时间": "2026-12-25T00:00:00Z",
+    "record_id": "rmO0IUeIydvilXR35R1FUR"
+   }
+  ],
+  "sales_stats": [
+   {
+    "产品中文名": "奶杏色上翻马桶扶手",
+    "产品名称": "",
+    "产品标识": "B0HHRL2G47",
+    "产品线": "马桶扶手",
+    "国家": "美国",
+    "备注": "单品新增统计（工作台内操作）",
+    "平台": "亚马逊",
+    "店铺名称": "",
+    "类目名称": "Toilet Safety Frames & Rails",
+    "统计日期": "2026-12-25T00:00:00Z",
+    "统计时间": "2026-12-25 15:56:18",
+    "统计期次": "2026-12-25 第1期",
+    "近一个月销量": 100,
+    "record_id": "pn2RTYyYbtkkhS6PCqUnCI"
+   },
+   {
+    "产品中文名": "轮椅马桶椅",
+    "产品名称": "",
+    "产品标识": "B0H3THSF9C",
+    "产品线": "马桶椅 / 增高椅",
+    "国家": "美国",
+    "备注": "单品新增统计（工作台内操作）",
+    "平台": "亚马逊",
+    "店铺名称": "",
+    "类目名称": "",
+    "统计日期": "2026-12-25T00:00:00Z",
+    "统计时间": "2026-12-25 16:09:38",
+    "统计期次": "2026-12-25 第2期",
+    "近一个月销量": 100,
+    "record_id": "mm6OdGyKSCiIvjv3Q1ju1m"
+   },
+   {
+    "产品中文名": "棕绿协步椅",
+    "产品名称": "绿棕协步椅",
+    "产品标识": "B0H2LYPNBC",
+    "产品线": "协步椅",
+    "国家": "美国",
+    "备注": "单品新增统计（工作台内操作）",
+    "平台": "亚马逊",
+    "店铺名称": "",
+    "类目名称": "Standard Walkers",
+    "统计日期": "2026-12-25T00:00:00Z",
+    "统计时间": "2026-12-25 16:28:52",
+    "统计期次": "2026-12-25 第3期",
+    "近一个月销量": 100,
+    "record_id": "AIDnEvfjLI2dRfmlrsTulj"
+   },
+   {
+    "产品中文名": "绿棕协步椅+棕色袋子",
+    "产品名称": "绿棕协步椅+棕色袋子",
+    "产品标识": "eUECBcxTg1q7Nbzx7xXv0W",
+    "产品线": "协步椅",
+    "国家": "美国",
+    "备注": "单品新增统计（工作台内操作）",
+    "平台": "亚马逊",
+    "店铺名称": "",
+    "类目名称": "Standard Walkers",
+    "统计日期": "2026-12-25T00:00:00Z",
+    "统计时间": "2026-12-25 16:28:58",
+    "统计期次": "2026-12-25 第4期",
+    "近一个月销量": 100,
+    "record_id": "pqTocZg80J6zNfCU83EtY4"
+   },
+   {
+    "产品中文名": "雾霾蓝洗澡椅",
+    "产品名称": "雾霾蓝洗澡椅",
+    "产品标识": "KingPavonini",
+    "产品线": "洗澡椅",
+    "国家": "美国",
+    "备注": "单品新增统计（工作台内操作）",
+    "平台": "亚马逊",
+    "店铺名称": "",
+    "类目名称": "Bath & Shower Safety Seating & Transfer Benches",
+    "统计日期": "2026-12-25T00:00:00Z",
+    "统计时间": "2026-12-25 16:42:41",
+    "统计期次": "2026-12-25 第5期",
+    "近一个月销量": 200,
+    "record_id": "3UNv8cvjwXWqIjaCFR1o3p"
+   },
+   {
+    "产品中文名": "天青色·洗澡椅",
+    "产品名称": "天青色洗澡椅",
+    "产品标识": "B0HGQ8GTNC",
+    "产品线": "洗澡椅",
+    "国家": "美国",
+    "备注": "单品新增统计（工作台内操作）",
+    "平台": "亚马逊",
+    "店铺名称": "",
+    "类目名称": "Bath & Shower Safety Seating & Transfer Benches",
+    "统计日期": "2026-12-25T00:00:00Z",
+    "统计时间": "2026-12-25 16:42:47",
+    "统计期次": "2026-12-25 第6期",
+    "近一个月销量": 100,
+    "record_id": "Gx7454HmIWTsLApaQVzxA0"
+   },
+   {
+    "产品中文名": "绿黑前臂拐",
+    "产品名称": "绿黑前臂拐",
+    "产品标识": "B0H3VBVCXN",
+    "产品线": "拐杖",
+    "国家": "美国",
+    "备注": "单品新增统计（工作台内操作）",
+    "平台": "亚马逊",
+    "店铺名称": "",
+    "类目名称": "Crutches",
+    "统计日期": "2026-12-25T00:00:00Z",
+    "统计时间": "2026-12-25 16:51:29",
+    "统计期次": "2026-12-25 第7期",
+    "近一个月销量": 800,
+    "record_id": "Qe36s00SvN25f3hPIoTxdb"
+   },
+   {
+    "产品中文名": "扶手下翻防撞条人体工程学床边扶手",
+    "产品名称": "",
+    "产品标识": "B0GRV1MLTN",
+    "产品线": "床边扶手",
+    "国家": "美国",
+    "备注": "单品新增统计（工作台内操作）",
+    "平台": "亚马逊",
+    "店铺名称": "",
+    "类目名称": "Assisting Rails",
+    "统计日期": "2026-12-25T00:00:00Z",
+    "统计时间": "2026-12-25 17:02:26",
+    "统计期次": "2026-12-25 第8期",
+    "近一个月销量": 700,
+    "record_id": "43CZfuLGLE8dPIo4K6GPnq"
+   },
+   {
+    "产品中文名": "扶手侧翻床边扶手",
+    "产品名称": "",
+    "产品标识": "B0HJ2LYGPN",
+    "产品线": "床边扶手",
+    "国家": "美国",
+    "备注": "单品新增统计（工作台内操作）",
+    "平台": "亚马逊",
+    "店铺名称": "",
+    "类目名称": "",
+    "统计日期": "2026-12-25T00:00:00Z",
+    "统计时间": "2026-12-25 17:04:56",
+    "统计期次": "2026-12-25 第9期",
+    "近一个月销量": 400,
+    "record_id": "R8KmJBFQAzKHaSoJPHNdMt"
+   },
+   {
+    "产品中文名": "插销固定 加高步凳",
+    "产品名称": "",
+    "产品标识": "B0FNW81SSX",
+    "产品线": "工具凳 / 步凳",
+    "国家": "美国",
+    "备注": "单品新增统计（工作台内操作）",
+    "平台": "亚马逊",
+    "店铺名称": "",
+    "类目名称": "Step Ladders",
+    "统计日期": "2026-12-25T00:00:00Z",
+    "统计时间": "2026-12-25 17:23:21",
+    "统计期次": "2026-12-25 第10期",
+    "近一个月销量": 300,
+    "record_id": "8GYUYIHYahk2MdS7w3ARc8"
+   }
+  ],
+  "lexicon": [
+   {
+    "产品线": "马桶扶手",
+    "内容": "Toilet Rails",
+    "国家": "美国",
+    "备注": "工作台内手动添加 2026-12-25 15:43:09",
+    "平台": "亚马逊",
+    "序号": 1,
+    "类型": "搜索关键词",
+    "record_id": "Vb1Gti2hITW0NcAZ2Pdvkh"
+   },
+   {
+    "产品线": "马桶扶手",
+    "内容": "Toilet Safety Frames & Rails",
+    "国家": "美国",
+    "备注": "工作台内手动添加 2026-12-25 15:43:31",
+    "平台": "亚马逊",
+    "序号": 1,
+    "类型": "主要类目",
+    "record_id": "u8KcJPUdLhVIsy3DAu5nP3"
+   },
+   {
+    "产品线": "马桶椅 / 增高椅",
+    "内容": "Bedside Commodes",
+    "国家": "美国",
+    "备注": "工作台内手动添加 2026-12-25 16:08:16",
+    "平台": "亚马逊",
+    "序号": 1,
+    "类型": "主要类目",
+    "record_id": "csB7ZCT6l7kjEPg3ehCcOI"
+   },
+   {
+    "产品线": "马桶椅 / 增高椅",
+    "内容": "commode chair",
+    "国家": "美国",
+    "备注": "工作台内手动添加 2026-12-25 16:08:29",
+    "平台": "亚马逊",
+    "序号": 1,
+    "类型": "搜索关键词",
+    "record_id": "SggXwPNTieBHhClYiAdDT7"
+   },
+   {
+    "产品线": "协步椅",
+    "内容": "Standard Walkers",
+    "国家": "美国",
+    "备注": "亚马逊·美国 手动添加 2026-12-25 16:22:17",
+    "平台": "亚马逊",
+    "序号": 1,
+    "类型": "主要类目",
+    "record_id": "IgkFTcMdSH0N5XfiWaoAvV"
+   },
+   {
+    "产品线": "协步椅",
+    "内容": "Folding Walker",
+    "国家": "美国",
+    "备注": "亚马逊·美国 手动添加 2026-12-25 16:22:29",
+    "平台": "亚马逊",
+    "序号": 1,
+    "类型": "搜索关键词",
+    "record_id": "uABb9TDg8jAsIc3LRcRUr9"
+   },
+   {
+    "产品线": "洗澡椅",
+    "内容": "Transfer Benches",
+    "国家": "美国",
+    "备注": "亚马逊·美国 手动添加 2026-12-25 16:32:57",
+    "平台": "亚马逊",
+    "序号": 1,
+    "类型": "主要类目",
+    "record_id": "QTpBgbisVs97GbX5GjbMZz"
+   },
+   {
+    "产品线": "洗澡椅",
+    "内容": "Shower Chair",
+    "国家": "美国",
+    "备注": "亚马逊·美国 手动添加 2026-12-25 16:33:06",
+    "平台": "亚马逊",
+    "序号": 1,
+    "类型": "搜索关键词",
+    "record_id": "ux0yo3FKCP4mj2T9ipvCZV"
+   },
+   {
+    "产品线": "拐杖",
+    "内容": "Crutches",
+    "国家": "美国",
+    "备注": "亚马逊·美国 手动添加 2026-12-25 16:46:48",
+    "平台": "亚马逊",
+    "序号": 1,
+    "类型": "搜索关键词",
+    "record_id": "5EHo28ezk9C9x1yVNi78Ds"
+   },
+   {
+    "产品线": "拐杖",
+    "内容": "Crutches",
+    "国家": "美国",
+    "备注": "亚马逊·美国 手动添加 2026-12-25 16:51:10",
+    "平台": "亚马逊",
+    "序号": 1,
+    "类型": "主要类目",
+    "record_id": "SWbsMu75FkL65DSyhTVsrz"
+   },
+   {
+    "产品线": "床边扶手",
+    "内容": "Bed Rails",
+    "国家": "美国",
+    "备注": "亚马逊·美国 手动添加 2026-12-25 16:52:32",
+    "平台": "亚马逊",
+    "序号": 1,
+    "类型": "搜索关键词",
+    "record_id": "Cj8dR5UEtBDmW2XWHMX02s"
+   },
+   {
+    "产品线": "床边扶手",
+    "内容": "Medical Bed Safety & Assisting Rails",
+    "国家": "美国",
+    "备注": "亚马逊·美国 手动添加 2026-12-25 16:52:39",
+    "平台": "亚马逊",
+    "序号": 1,
+    "类型": "主要类目",
+    "record_id": "WFeNTXd6aqjVXShYRszC8q"
+   },
+   {
+    "产品线": "工具凳 / 步凳",
+    "内容": "Work Platform",
+    "国家": "美国",
+    "备注": "亚马逊·美国 手动添加 2026-12-25 17:22:50",
+    "平台": "亚马逊",
+    "序号": 1,
+    "类型": "搜索关键词",
+    "record_id": "8xFGY8QAT8TkGyc71yHhVo"
+   },
+   {
+    "产品线": "工具凳 / 步凳",
+    "内容": "Step Ladders",
+    "国家": "美国",
+    "备注": "亚马逊·美国 手动添加 2026-12-25 17:22:54",
+    "平台": "亚马逊",
+    "序号": 1,
+    "类型": "主要类目",
+    "record_id": "yV5cGLLWvAgUCXjilZWRxD"
+   }
+  ],
+  "stores": [],
+  "store_monitors": [],
+  "refresh_logs": []
+ }
+}
